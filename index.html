@@ -61,7 +61,7 @@
   <div class="actions">
     <button class="btn" id="saveBtn">Salvar contato</button>
     <a class="btn ghost" href="https://wa.me/5511967073038" rel="noopener">Chamar no WhatsApp</a>
-    <a class="btn ghost" href="https://www.fresha.com/pt/a/barbearia-do-ju-braganca-paulista-rua-doutor-antonio-da-cruz-482-1-rz1g8hql/booking?menu=true&share=true&pId=2840182&cartId=1a388785-8e37-4fa2-b62c-ec2de020215f" rel="noopener">Conheça nossos serviços</a>
+    <a class="btn ghost" href="https://www.barbeariadoju.com.br/agendar/" rel="noopener">Conheça nossos serviços</a>
     <div id="iosHelp" class="device"><strong>iPhone:</strong> depois de tocar em Salvar contato, abra o arquivo baixado e selecione Adicionar Contato.</div>
     <div id="androidHelp" class="device"><strong>Android:</strong> toque em Salvar contato e confirme para adicionar na sua agenda.</div>
   </div>
@@ -69,7 +69,7 @@
   <h2>Informações</h2>
   <div class="item"><span class="rotulo">Telefone / WhatsApp</span><span class="valor">+55 11 96707-3038</span></div>
   <div class="item"><span class="rotulo">Endereço</span><span class="valor">Rua Dr. Antônio da Cruz, 482 — Centro — Bragança Paulista/SP</span></div>
-  <div class="item"><span class="rotulo">Atendimento</span><span class="valor">Terça a sexta, 8h às 19h · Sábado, 8h às 15h</span></div>
+  <div class="item"><span class="rotulo">Atendimento</span><span class="valor">Terça a sexta, 8h30 às 19h · Sábado, 8h30 às 15h</span></div>
   <div class="item"><span class="rotulo">Serviços</span><span class="valor">Cortes masculinos, barba, barboterapia e atendimento personalizado.</span></div>
 
   <footer>
@@ -81,7 +81,7 @@
 <div class="toast" id="toast">Contato pronto para salvar.</div>
 
 <script>
-const vcard = `BEGIN:VCARD\nVERSION:3.0\nN:do Ju;Barbearia;;;\nFN:Barbearia do Ju\nORG:Barbearia do Ju\nTITLE:Barbeiro Proprietário\nTEL;TYPE=CELL,WORK:+5511967073038\nADR;TYPE=WORK:;;Rua Dr. Antônio da Cruz, 482;Bragança Paulista;SP;12900350;Brasil\nURL:https://linktr.ee/barbeariadoju_\nNOTE:Barbearia do Ju | Cortes masculinos, barba, barboterapia e atendimento personalizado. Ambiente climatizado, café e Wi-Fi para clientes. Atendimento: terça a sexta das 08h às 19h e sábado das 08h às 15h. Agende pelo WhatsApp!\nEND:VCARD`;
+const vcard = `BEGIN:VCARD\nVERSION:3.0\nN:do Ju;Barbearia;;;\nFN:Barbearia do Ju\nORG:Barbearia do Ju\nTITLE:Barbeiro Proprietário\nTEL;TYPE=CELL,WORK:+5511967073038\nADR;TYPE=WORK:;;Rua Dr. Antônio da Cruz, 482;Bragança Paulista;SP;12900350;Brasil\nURL:https://linktr.ee/barbeariadoju_\nNOTE:Barbearia do Ju | Cortes masculinos, barba, barboterapia e atendimento personalizado. Ambiente climatizado, café e Wi-Fi para clientes. Atendimento: terça a sexta das 08h30 às 19h e sábado das 08h30 às 15h. Agende pelo WhatsApp!\nEND:VCARD`;
 const isIOS = /iPad|iPhone|iPod/.test(navigator.userAgent) || (navigator.platform === 'MacIntel' && navigator.maxTouchPoints > 1);
 const isAndroid = /Android/.test(navigator.userAgent);
 if (isIOS) document.getElementById('iosHelp').classList.add('show');
